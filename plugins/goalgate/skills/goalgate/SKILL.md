@@ -6,7 +6,7 @@ disable-model-invocation: false
 
 # Goal Gate
 
-Goal Gate is opt-in. Use it only when the user explicitly invokes `/goalgate:run` or asks for a verifier-first intake.
+Goal Gate is opt-in. Use it only when the user explicitly invokes `$goalgate`, invokes `/goalgate` in a Codex surface that exposes enabled skills in the slash menu, or asks for a verifier-first intake.
 
 ## Core Rules
 

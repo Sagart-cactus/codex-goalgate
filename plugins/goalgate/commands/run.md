@@ -109,7 +109,7 @@ Repeat `--criterion`, `--constraint`, and `--non-goal` as needed.
 ## Example Usage
 
 ```text
-/goalgate:run fix the dashboard filters
-/goalgate:run refactor auth middleware without behavior changes
-/goalgate:run add a signup CTA on the mobile login page
+$goalgate fix the dashboard filters
+$goalgate refactor auth middleware without behavior changes
+$goalgate add a signup CTA on the mobile login page
 ```
