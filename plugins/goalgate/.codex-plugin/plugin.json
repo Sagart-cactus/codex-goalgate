@@ -1,0 +1,38 @@
+{
+  "name": "goalgate",
+  "version": "0.1.0",
+  "description": "Verifier-first task intake and approval flow for Codex.",
+  "author": {
+    "name": "Sagar Trivedi",
+    "email": "sagar.y.trivedi@gmail.com",
+    "url": "https://github.com/Sagart-cactus"
+  },
+  "homepage": "https://github.com/Sagart-cactus/codex-goalgate",
+  "repository": "https://github.com/Sagart-cactus/codex-goalgate",
+  "license": "MIT",
+  "keywords": [
+    "goalgate",
+    "verifier-first",
+    "acceptance-criteria",
+    "approval",
+    "planning"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Goal Gate",
+    "shortDescription": "Clarify goals, define checks, then ask for go-ahead.",
+    "longDescription": "Goal Gate is an opt-in Codex plugin that turns a task prompt into an explicit goal, measurable success criteria, and a verification plan before implementation starts. If the repo has no reliable verifier, it warns and asks for approval before proceeding anyway.",
+    "developerName": "Sagar Trivedi",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/Sagart-cactus/codex-goalgate",
+    "defaultPrompt": [
+      "Use Goal Gate for this task before coding",
+      "Draft success criteria and a verification plan",
+      "Proceed only after I approve the goal packet"
+    ]
+  }
+}
